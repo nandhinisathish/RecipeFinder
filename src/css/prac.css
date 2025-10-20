@@ -1,0 +1,25 @@
+.parent{
+    position: relative;
+    height: 100px;
+    width: 200px;
+    background-color: aquamarine;
+}
+
+.child{
+
+    position: absolute;
+    height: 20px;
+    width: 40px;
+    background-color: antiquewhite;
+}
+
+import '../css/prac.css'
+
+<div className='parent'>
+    <div className= 'child1' >
+
+    </div>
+    <div className='child2'>
+
+    </div>
+</div>
