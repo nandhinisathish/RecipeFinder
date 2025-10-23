@@ -1,7 +1,7 @@
 import "../css/RecipeModal.css";
 import FavouriteButton from "./FavouriteButton";
 import { AppContext, useAppContext } from "../context/AppContext.jsx";
-const RecipeModal = ({ recipe, closeModal }) => {
+const RecipeModal = ({ recipe, closeModal}) => {
   const {
     isSelectedFavouriteBtn,
     setIsSelectedFavouriteBtn,

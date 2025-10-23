@@ -36,7 +36,7 @@ const Search = ({searchTerm, setSearchTerm,  onRandomRecipeClick}) => {
                
         </form>
 
-        <div className="random-button-container">
+        {/* <div className="random-button-container">
           <button id="random-button" className="random-button" onClick={onRandomRecipeClick}>
             Get Random Recipe
           </button>
@@ -44,7 +44,7 @@ const Search = ({searchTerm, setSearchTerm,  onRandomRecipeClick}) => {
 
         <div className="message" id="message-area">
           Search for a recipe or get a random one!
-        </div>
+        </div> */}
 
         <div className="results-grid" id="results-grid"></div>
       </div>)

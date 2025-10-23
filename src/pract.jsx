@@ -1,40 +1,16 @@
-// ✅ Imports
-import React, { useState, useEffect } from "react";
-import Search from "./components/Search";
+import { Link } from 'react-router-dom';
 
-// ✅ Static config
-const API_BASE_URL = "https://www.themealdb.com/api/json/v1/1/";
-const API_SEARCH_URL = "search.php?s=";
-
-const App = () => {
-  // ✅ State
-  const [searchTerm, setSearchTerm] = useState("");
-  const [recipeList, setRecipeList] = useState([]);
-  const [isLoading, setIsLoading] = useState(false);
-  const [errMessage, setErrMessage] = useState("");
-
-  // ✅ Event handler
-  const handleSearch = (e) => {
-    e.preventDefault();
-    SearchRecipes();
-  };
-
-  // ✅ Function using state
-  const SearchRecipes = async () => {
-    // ...
-  };
-
+const Navbar = () => {
   return (
-    <>
-      <Search
-        searchTerm={searchTerm}
-        setSearchTerm={setSearchTerm}
-        handleSearch={handleSearch}
-      />
-      {/* render recipe list */}
-    </>
+    <nav>
+      <Link to="/">Home</Link> | 
+      <Link to="/about">About</Link> | 
+      <Link to="/contact">Contact</Link>
+    </nav>
   );
 };
+
+export default Navbar;
 
 // ✅ Export
 export default App;
